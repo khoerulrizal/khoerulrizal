@@ -29,17 +29,17 @@ const rizal = {
 ```
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C888%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C890%20hrs%2014%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-813%20hrs%2042%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-820%20hrs%2033%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 218.9 kB Used in GitHub's Storage 
  > 
-> 🏆 3,905 Contributions in the Year 2026
+> 🏆 3,955 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -53,46 +53,47 @@ const rizal = {
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    34 hrs 32 mins      ██████████████████████░░░   86.61 % 
-TypeScript               1 hr 47 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
-Markdown                 1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
-JavaScript               49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
-Bash                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
+Other                    33 hrs 21 mins      █████████████████████░░░░   84.32 % 
+TypeScript               2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
+Markdown                 1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
+JavaScript               45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
+Bash                     29 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
 
 🔥 Editors: 
-Claude Code              22 hrs 6 mins       ██████████████░░░░░░░░░░░   55.46 % 
-Dia                      10 hrs 49 mins      ███████░░░░░░░░░░░░░░░░░░   27.14 % 
-Muxy                     6 hrs 20 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.88 % 
-Antigravity CLI          31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
-VS Code                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+Claude Code              23 hrs 35 mins      ███████████████░░░░░░░░░░   59.64 % 
+Dia                      8 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   21.14 % 
+Muxy                     7 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
+Antigravity CLI          28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
+Reactotron               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 💻 Operating System: 
-Mac                      39 hrs 52 mins      █████████████████████████   100.00 % 
+Mac                      39 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 27 hrs 39 mins (69.36%)
+⏱ AI Coding Time: 29 hrs 10 mins (73.75%)
 
-✍️ 14,783 lines written by AI, 7 lines written by hand (99.95% AI-written)
+✍️ 20,870 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 26,750,582 Input Tokens, 3,413,596 Output Tokens
+🔤 33,808,352 Input Tokens, 4,358,615 Output Tokens
 
-💵 $391.21 Estimated AI Cost This Week
+💵 $430.52 Estimated AI Cost This Week
 
-🧠 3116 AI Sessions, 7735 AI Prompts
+🧠 3316 AI Sessions, 8210 AI Prompts
 
-Opus                     16,646 lines        █████████████████████████   99.40 % 
-Fable                    100 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     18,908 lines        ████████████████████░░░░░   81.18 % 
+Sonnet                   4,283 lines         █████░░░░░░░░░░░░░░░░░░░░   18.39 % 
+Fable                    100 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.95% of written lines came from AI
-📚 Verbose Prompter — average 5,386 characters per prompt
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 6,289 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.08% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -108,7 +109,7 @@ Ruby                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 07/12/2026 05:05:33 UTC
+ Last Updated on 08/12/2026 08:58:03 UTC
 <!--END_SECTION:waka-->
 </details>
 <br/>
