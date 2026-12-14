@@ -39,7 +39,7 @@ const rizal = {
 
 > 📦 218.9 kB Used in GitHub's Storage 
  > 
-> 🏆 4,169 Contributions in the Year 2026
+> 🏆 4,193 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -53,35 +53,35 @@ const rizal = {
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    32 hrs              ███████████████████░░░░░░   76.59 % 
-Markdown                 3 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
-JavaScript               2 hrs 18 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
-TypeScript               1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
-Go                       48 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
+Other                    31 hrs 45 mins      ███████████████████░░░░░░   76.46 % 
+Markdown                 3 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
+JavaScript               2 hrs 18 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
+TypeScript               1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
+Go                       48 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
 
 🔥 Editors: 
-Claude Code              34 hrs 14 mins      ████████████████████░░░░░   81.94 % 
-Muxy                     7 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
-Antigravity CLI          9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+Claude Code              34 hrs 14 mins      █████████████████████░░░░   82.42 % 
+Muxy                     7 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
+Antigravity CLI          5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 DeviceHub                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
 VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 Operating System: 
-Mac                      41 hrs 47 mins      █████████████████████████   100.00 % 
+Mac                      41 hrs 32 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 39 hrs 43 mins (95.08%)
+⏱ AI Coding Time: 39 hrs 34 mins (95.27%)
 
 ✍️ 17,537 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 47,772,963 Input Tokens, 6,446,520 Output Tokens
+🔤 47,665,965 Input Tokens, 6,441,414 Output Tokens
 
-💵 $586.20 Estimated AI Cost This Week
+💵 $586.00 Estimated AI Cost This Week
 
-🧠 4599 AI Sessions, 11481 AI Prompts
+🧠 4598 AI Sessions, 11479 AI Prompts
 
 Opus                     14,511 lines        ███████████████████░░░░░░   77.21 % 
 Sonnet                   4,283 lines         ██████░░░░░░░░░░░░░░░░░░░   22.79 % 
@@ -90,7 +90,7 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 6,240 characters per prompt
+📚 Verbose Prompter — average 6,241 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -98,17 +98,17 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               47 repos            ██████████░░░░░░░░░░░░░░░   40.17 % 
-TypeScript               36 repos            ████████░░░░░░░░░░░░░░░░░   30.77 % 
-Go                       7 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.98 % 
-HTML                     5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
+JavaScript               47 repos            ██████████░░░░░░░░░░░░░░░   39.83 % 
+TypeScript               37 repos            ████████░░░░░░░░░░░░░░░░░   31.36 % 
+Go                       7 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.93 % 
+HTML                     5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
 Ruby                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 ```
 
 
 
 
- Last Updated on 13/12/2026 10:43:42 UTC
+ Last Updated on 14/12/2026 11:29:01 UTC
 <!--END_SECTION:waka-->
 </details>
 <br/>
