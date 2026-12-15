@@ -29,9 +29,9 @@ const rizal = {
 ```
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C897%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C899%20hrs%2012%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-853%20hrs%209%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-859%20hrs%2049%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -39,7 +39,7 @@ const rizal = {
 
 > 📦 218.9 kB Used in GitHub's Storage 
  > 
-> 🏆 4,193 Contributions in the Year 2026
+> 🏆 4,242 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -53,44 +53,43 @@ const rizal = {
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    31 hrs 45 mins      ███████████████████░░░░░░   76.46 % 
-Markdown                 3 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
-JavaScript               2 hrs 18 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
-TypeScript               1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
-Go                       48 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
+Other                    32 hrs 16 mins      ████████████████████░░░░░   78.10 % 
+Markdown                 3 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
+JavaScript               2 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
+TypeScript               53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
+Go                       41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
 
 🔥 Editors: 
-Claude Code              34 hrs 14 mins      █████████████████████░░░░   82.42 % 
-Muxy                     7 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
-Antigravity CLI          5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+Claude Code              33 hrs 8 mins       ████████████████████░░░░░   80.22 % 
+Muxy                     7 hrs 55 mins       █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
+Antigravity CLI          6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 DeviceHub                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
-VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 💻 Operating System: 
-Mac                      41 hrs 32 mins      █████████████████████████   100.00 % 
+Mac                      41 hrs 18 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 39 hrs 34 mins (95.27%)
+⏱ AI Coding Time: 39 hrs 22 mins (95.29%)
 
-✍️ 17,537 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 12,560 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 47,665,965 Input Tokens, 6,441,414 Output Tokens
+🔤 40,816,607 Input Tokens, 5,355,773 Output Tokens
 
-💵 $586.00 Estimated AI Cost This Week
+💵 $524.10 Estimated AI Cost This Week
 
-🧠 4598 AI Sessions, 11479 AI Prompts
+🧠 4338 AI Sessions, 10792 AI Prompts
 
-Opus                     14,511 lines        ███████████████████░░░░░░   77.21 % 
-Sonnet                   4,283 lines         ██████░░░░░░░░░░░░░░░░░░░   22.79 % 
+Opus                     13,296 lines        █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 6,241 characters per prompt
+📚 Verbose Prompter — average 5,509 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -108,7 +107,7 @@ Ruby                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 11:29:01 UTC
+ Last Updated on 15/12/2026 17:32:54 UTC
 <!--END_SECTION:waka-->
 </details>
 <br/>
