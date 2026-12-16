@@ -29,9 +29,9 @@ const rizal = {
 ```
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C899%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C899%20hrs%2043%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-859%20hrs%2049%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-866%20hrs%2031%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -39,7 +39,7 @@ const rizal = {
 
 > 📦 218.9 kB Used in GitHub's Storage 
  > 
-> 🏆 4,242 Contributions in the Year 2026
+> 🏆 4,266 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -53,43 +53,43 @@ const rizal = {
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    32 hrs 16 mins      ████████████████████░░░░░   78.10 % 
-Markdown                 3 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
-JavaScript               2 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
-TypeScript               53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
-Go                       41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
+Other                    30 hrs 24 mins      ████████████████████░░░░░   79.56 % 
+JavaScript               2 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.29 % 
+Markdown                 2 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
+TypeScript               52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
+Diff                     41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
 
 🔥 Editors: 
-Claude Code              33 hrs 8 mins       ████████████████████░░░░░   80.22 % 
-Muxy                     7 hrs 55 mins       █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
-Antigravity CLI          6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
-DeviceHub                5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
+Claude Code              29 hrs 40 mins      ███████████████████░░░░░░   77.62 % 
+Muxy                     8 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   21.83 % 
+Antigravity CLI          5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+DeviceHub                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
 VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 💻 Operating System: 
-Mac                      41 hrs 18 mins      █████████████████████████   100.00 % 
+Mac                      38 hrs 13 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 39 hrs 22 mins (95.29%)
+⏱ AI Coding Time: 36 hrs 5 mins (94.41%)
 
-✍️ 12,560 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 10,722 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 40,816,607 Input Tokens, 5,355,773 Output Tokens
+🔤 36,904,728 Input Tokens, 4,551,666 Output Tokens
 
-💵 $524.10 Estimated AI Cost This Week
+💵 $452.57 Estimated AI Cost This Week
 
-🧠 4338 AI Sessions, 10792 AI Prompts
+🧠 3643 AI Sessions, 8874 AI Prompts
 
-Opus                     13,296 lines        █████████████████████████   100.00 % 
+Opus                     11,265 lines        █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 5,509 characters per prompt
+📚 Verbose Prompter — average 5,391 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -107,7 +107,7 @@ Ruby                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 17:32:54 UTC
+ Last Updated on 16/12/2026 10:31:50 UTC
 <!--END_SECTION:waka-->
 </details>
 <br/>
