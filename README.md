@@ -29,9 +29,9 @@ const rizal = {
 ```
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C909%20hrs%2019%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C909%20hrs%2026%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-907%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-909%20hrs%209%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -39,7 +39,7 @@ const rizal = {
 
 > 📦 218.9 kB Used in GitHub's Storage 
  > 
-> 🏆 4,530 Contributions in the Year 2026
+> 🏆 4,535 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -53,37 +53,37 @@ const rizal = {
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    25 hrs 40 mins      ████████████████████░░░░░   81.62 % 
-TypeScript               2 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
-Markdown                 1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 % 
-JSON                     33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
-Diff                     32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
+Other                    21 hrs 35 mins      ████████████████████░░░░░   81.72 % 
+TypeScript               1 hr 59 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.55 % 
+Markdown                 1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
+JSON                     31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
+Diff                     22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
 
 🔥 Editors: 
-Claude Code              21 hrs              █████████████████░░░░░░░░   66.78 % 
-Muxy                     9 hrs 37 mins       ████████░░░░░░░░░░░░░░░░░   30.60 % 
-Antigravity CLI          39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
-VS Code                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
-DeviceHub                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+Claude Code              16 hrs 53 mins      ████████████████░░░░░░░░░   63.95 % 
+Muxy                     8 hrs 38 mins       ████████░░░░░░░░░░░░░░░░░   32.70 % 
+Antigravity CLI          49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.11 % 
+VS Code                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 💻 Operating System: 
-Mac                      31 hrs 26 mins      █████████████████████████   100.00 % 
+Mac                      26 hrs 25 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 27 hrs 46 mins (88.31%)
+⏱ AI Coding Time: 22 hrs 58 mins (86.99%)
 
-✍️ 5,693 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 4,437 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 23,098,728 Input Tokens, 2,352,313 Output Tokens
+🔤 16,973,554 Input Tokens, 1,834,358 Output Tokens
 
-💵 $247.07 Estimated AI Cost This Week
+💵 $186.91 Estimated AI Cost This Week
 
-🧠 2132 AI Sessions, 5546 AI Prompts
+🧠 1668 AI Sessions, 4428 AI Prompts
 
-Opus                     7,686 lines         █████████████████████████   100.00 % 
+Opus                     6,037 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -91,7 +91,7 @@ Antigravity-Cli          0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 5,237 characters per prompt
+📚 Verbose Prompter — average 5,075 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.03% of changed lines were hand-edited
 ```
@@ -109,7 +109,7 @@ Ruby                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 03:48:33 UTC
+ Last Updated on 26/12/2026 03:46:17 UTC
 <!--END_SECTION:waka-->
 </details>
 <br/>
