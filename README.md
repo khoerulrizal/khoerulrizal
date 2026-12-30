@@ -29,9 +29,9 @@ const rizal = {
 ```
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C912%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C914%20hrs%2032%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-916%20hrs%2053%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-926%20hrs%204%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -39,7 +39,7 @@ const rizal = {
 
 > 📦 218.9 kB Used in GitHub's Storage 
  > 
-> 🏆 4,586 Contributions in the Year 2026
+> 🏆 4,617 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -53,37 +53,37 @@ const rizal = {
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    21 hrs 31 mins      ████████████████████░░░░░   79.09 % 
-Markdown                 1 hr 56 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
-TypeScript               1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
-JSON                     30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.88 % 
-Diff                     22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 % 
+Other                    24 hrs 27 mins      ████████████████████░░░░░   78.18 % 
+Markdown                 2 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 % 
+TypeScript               1 hr 45 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.59 % 
+Diff                     36 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
+JavaScript               30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
 
 🔥 Editors: 
-Claude Code              17 hrs 9 mins       ████████████████░░░░░░░░░   63.05 % 
-Muxy                     8 hrs 48 mins       ████████░░░░░░░░░░░░░░░░░   32.38 % 
-Antigravity CLI          50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.11 % 
-VS Code                  22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.37 % 
-Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+Claude Code              20 hrs 21 mins      ████████████████░░░░░░░░░   65.09 % 
+Muxy                     9 hrs 17 mins       ███████░░░░░░░░░░░░░░░░░░   29.71 % 
+Antigravity CLI          45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.42 % 
+VS Code                  35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
+DeviceHub                15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
 
 💻 Operating System: 
-Mac                      27 hrs 13 mins      █████████████████████████   100.00 % 
+Mac                      31 hrs 17 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 58 mins (88.06%)
+⏱ AI Coding Time: 27 hrs 59 mins (89.49%)
 
-✍️ 3,362 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,622 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 17,624,896 Input Tokens, 1,897,543 Output Tokens
+🔤 22,590,376 Input Tokens, 2,303,268 Output Tokens
 
-💵 $195.38 Estimated AI Cost This Week
+💵 $240.77 Estimated AI Cost This Week
 
-🧠 1758 AI Sessions, 4652 AI Prompts
+🧠 2060 AI Sessions, 5602 AI Prompts
 
-Opus                     4,993 lines         █████████████████████████   100.00 % 
+Opus                     3,273 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -91,9 +91,9 @@ Vscode                   0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 4,825 characters per prompt
+📚 Verbose Prompter — average 4,814 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.04% of changed lines were hand-edited
+🚀 High AI Trust — 0.06% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -109,7 +109,7 @@ Ruby                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 05:14:32 UTC
+ Last Updated on 30/12/2026 04:04:18 UTC
 <!--END_SECTION:waka-->
 </details>
 <br/>
