@@ -29,9 +29,9 @@ const rizal = {
 ```
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C915%20hrs%2058%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C917%20hrs%2043%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-932%20hrs%2030%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-938%20hrs%2017%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -39,7 +39,7 @@ const rizal = {
 
 > 📦 218.9 kB Used in GitHub's Storage 
  > 
-> 🏆 4,664 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -53,47 +53,45 @@ const rizal = {
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    23 hrs 28 mins      ███████████████████░░░░░░   76.96 % 
-Markdown                 2 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
-TypeScript               1 hr 40 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.49 % 
-Diff                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
-Go                       34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.87 % 
+Other                    24 hrs 56 mins      ███████████████████░░░░░░   74.80 % 
+Markdown                 2 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 % 
+TypeScript               2 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
+Diff                     1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
+Go                       41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.07 % 
 
 🔥 Editors: 
-Claude Code              21 hrs 19 mins      █████████████████░░░░░░░░   69.91 % 
-Muxy                     7 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   25.30 % 
-VS Code                  47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
-Antigravity CLI          23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
-DeviceHub                15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+Claude Code              24 hrs 46 mins      ███████████████████░░░░░░   74.33 % 
+Muxy                     7 hrs 21 mins       ██████░░░░░░░░░░░░░░░░░░░   22.07 % 
+VS Code                  44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
+DeviceHub                17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+Antigravity CLI          10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 
 💻 Operating System: 
-Mac                      30 hrs 30 mins      █████████████████████████   100.00 % 
+Mac                      33 hrs 20 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 3 mins (92.01%)
+⏱ AI Coding Time: 30 hrs 46 mins (92.29%)
 
-✍️ 3,451 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 4,740 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 24,962,167 Input Tokens, 2,501,353 Output Tokens
+🔤 34,666,715 Input Tokens, 3,100,690 Output Tokens
 
-💵 $269.83 Estimated AI Cost This Week
+💵 $339.71 Estimated AI Cost This Week
 
-🧠 2214 AI Sessions, 5971 AI Prompts
+🧠 2570 AI Sessions, 6728 AI Prompts
 
-Opus                     4,024 lines         █████████████████████████   100.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     5,671 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 4,921 characters per prompt
+📚 Verbose Prompter — average 5,886 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.05% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -109,7 +107,7 @@ Ruby                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 04:15:36 UTC
+ Last Updated on 01/01/2027 04:34:12 UTC
 <!--END_SECTION:waka-->
 </details>
 <br/>
